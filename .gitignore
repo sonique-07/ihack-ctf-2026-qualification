@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+*.pcap
+*.pcapng
+*.apk
+*.zip
+*.tar.gz
